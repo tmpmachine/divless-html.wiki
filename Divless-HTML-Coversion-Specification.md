@@ -1,0 +1,5 @@
+Here's a standarized way to implement divless HTML format conversion in your application : 
+1. Saving divless HTML files outside `.divless` folder should not convert them into HTML format, unless you're running a script to batch convert `.divless` HTML files intentionally.
+2. Saving divless HTML formatted file inside `.divless` folder should create or replace `.html` file with the same name outside of `.divless` folder with the content of the result of divless HTML conversion.
+3. IDE that supports previewing HTML files should allow for divless HTML format conversion of the previewed `.html` file even if the `.divless` folder doesn't exists. 
+4. IDE that supports downloading files should allow for divless HTML format conversion of the downloaded `.html` files even if the .divless folder doesn't exists. 
